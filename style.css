@@ -3,7 +3,15 @@
     padding:0;
     box-sizing:border-box;
 }
+.light {
+    background-color: white;
+    color: black;
+}
 
+.dark {
+    background-color: #222;
+    color: white;
+}
 body{
 
     height:100vh;
@@ -15,6 +23,36 @@ body{
     background:#121212;
 
     font-family:Arial, Helvetica, sans-serif;
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 24px;
+
+    background-color: #333;
+    color: white;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+
+}
+
+#theme-toggle:hover {
+    transform: scale(1.1);
 }
 
 .container{

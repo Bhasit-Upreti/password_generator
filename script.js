@@ -1,3 +1,4 @@
+const mode=document.getElementById("theme-toggle");
 const lengthInput = document.getElementById("length");
 const uppercase = document.getElementById("uppercase");
 const lowercase = document.getElementById("lowercase");
@@ -12,6 +13,18 @@ const upperChars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 const lowerChars = "abcdefghijklmnopqrstuvwxyz";
 const numberChars = "0123456789";
 const symbolChars = "!@#$%^&*()_+-=[]{}|;:,.<>?";
+
+mode.addEventListener("click",()=>{
+    if(document.body.className=="light"){
+        document.body.className = "dark";
+        mode.textContent="🌙";
+    }
+    else if( document.body.className =="dark"){
+        document.body.className = "light";
+        mode.textContent="🌞";
+    }
+        
+})
 
 generateButton.addEventListener("click", () => {
     const passwordlength=parseInt(lengthInput.value);
